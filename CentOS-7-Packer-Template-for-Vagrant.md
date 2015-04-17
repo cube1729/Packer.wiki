@@ -1,4 +1,4 @@
-# CentOS Packer Template Build
+# CentOS Packer Template for Vagrant
 
 ## Prerequisites
 * Packer
@@ -28,4 +28,7 @@ Create a directory location to store all components of the template. Within this
        ]
     }
 
+This template is a basic builder that will download the ISO and launch a VirtualBox Centos machine but does not create any artefacts.
+
+It is a good idea to run 'packer build centos7.json' in order to download the ISO in preparation. 
 
