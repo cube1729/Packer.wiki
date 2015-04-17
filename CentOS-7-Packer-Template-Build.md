@@ -12,4 +12,20 @@ Create a directory location to store all components of the template. Within this
 
 ## Base packer builder - centos7.json
 
-      
+    {
+       "builders": [
+          {
+             "type": "virtualbox-iso",
+             "guest_os_type": "RedHat_64",
+             "iso_checksum": "e3afe3f1121d69c40cc23f0bafa05e5d",
+             "iso_checksum_type": "md5",
+             "iso_url": "http://centos.openitc.uk/7.0.1406/isos/x86_64/CentOS-7.0-1406-x86_64-Minimal.iso",
+             "ssh_username": "vagrant",
+             "ssh_password": "vagrant",
+             "disk_size": 20480,
+             "shutdown_command": "sudo -S shutdown -P now"
+          }
+       ]
+    }
+
+
